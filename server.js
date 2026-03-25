@@ -10,11 +10,7 @@ const app = express();
 app.use(bodyParser.json({ limit: '10mb' }));
 app.use(bodyParser.urlencoded({ extended: true, limit: '10mb' }));
 
-const s3 = new AWS.S3({
-    aws_access_key_id: 'AKIA3IDL3UNFIUEW94WH',
-    aws_secret_access_key: 'F9dOXRZc8dSfGQZmfb48v22Bt7PmjaqccUcQdNSD',
-    aws_region: 'us-east-1'
-});
+const s3 = new AWS.S3({});
 
 const AWS_BUCKET_NAME = 'demo-tecnica-clsc2';
 
